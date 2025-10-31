@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/static/css/main.93dbc0cd.css",
+    "main.js": "/static/js/main.2282a37c.js",
+    "static/js/453.117b0875.chunk.js": "/static/js/453.117b0875.chunk.js",
+    "static/media/banner-2.jpg": "/static/media/banner-2.5ec5d1463c5944cd0782.jpg",
+    "static/media/banner-1.jpg": "/static/media/banner-1.637ac945b76cc3a9cfaa.jpg",
+    "static/media/about-3.jpg": "/static/media/about-3.c66a63fc96b4e5957478.jpg",
+    "static/media/product-1.jpg": "/static/media/product-1.8b94a80be147055bac8b.jpg",
+    "static/media/about-1.jpg": "/static/media/about-1.1f97191502934e7592d3.jpg",
+    "static/media/gallery-2.jpg": "/static/media/gallery-2.4bb4ad0da3adf252467c.jpg",
+    "static/media/gallery-3.jpg": "/static/media/gallery-3.642b2767abf73ffa896d.jpg",
+    "static/media/web-media-tricks.png": "/static/media/web-media-tricks.a77a452292c395ec027a.png",
+    "static/media/about-2.jpg": "/static/media/about-2.c10e6b31e4e996e90851.jpg",
+    "static/media/product-4.jpg": "/static/media/product-4.fd94649db8f48baaba53.jpg",
+    "static/media/product-3.jpg": "/static/media/product-3.a6a996e28c5ebff98f72.jpg",
+    "static/media/gallery-1.jpg": "/static/media/gallery-1.5b1d34a4bf127ef95bd6.jpg",
+    "static/media/product-6.jpg": "/static/media/product-6.f5cdcac3bd31a0276aeb.jpg",
+    "static/media/product-2.jpg": "/static/media/product-2.4d6fca3edc108c383993.jpg",
+    "static/media/product-5.jpg": "/static/media/product-5.a747efb2668f415c240f.jpg",
+    "static/media/01_1.png": "/static/media/01_1.e0c652b40cb1d50172d2.png",
+    "static/media/experience.svg": "/static/media/experience.cfa736ae1aa9e44cb0f7e9c739fef373.svg",
+    "index.html": "/index.html",
+    "main.93dbc0cd.css.map": "/static/css/main.93dbc0cd.css.map",
+    "main.2282a37c.js.map": "/static/js/main.2282a37c.js.map",
+    "453.117b0875.chunk.js.map": "/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.93dbc0cd.css",
+    "static/js/main.2282a37c.js"
+  ]
+}
